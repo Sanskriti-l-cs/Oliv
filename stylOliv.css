@@ -1,0 +1,128 @@
+main{
+    margin: 0;
+    padding: 0;
+    
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    /*background-color: #ffffff;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.05);*/
+    
+    top: 0;
+    z-index: 1000;
+}
+#oliv{
+    margin-left: -40px;
+    font-size: 2rem;
+}
+
+.logo img{
+    height: 100px;
+    width: 150px;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#adv{
+    border:6px solid rgb(219, 215, 216);
+    background-color: rgb(219, 215, 216);
+    border-radius: 45%;
+    margin-left: 25px;
+    font-size: 1.2rem;
+}
+
+.right-nav{
+    display: flex;         
+    align-items: center;  
+    font-size: 1.2rem;
+    gap: 24px;
+}
+.dropbtn {
+  background-color: transparent; /* Makes the background clear */
+  color: #333333;               /* Sets the icon color (change as needed) */
+  border: none;                  /* Removes the default button border outline */
+  cursor: pointer;               /* Keeps the hand pointer on hover */
+  padding: 8px;                  /* Keeps a small clickable area around the icon */
+  font-size: 16px;               /* Adjusts the size of the icon */
+}
+#icon{
+    width: 70px;
+    border: 2px solid ;
+    padding: 10px;
+    align-items: centre;
+    border-radius: 43%;
+    text-align: center;
+}
+.right-nav span:hover{
+    transform: translateY(-5px); 
+}
+
+hr{
+    width: 1250px;
+    margin-top: -25px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #f5f3f1,
+        transparent
+    );             /* Removes the default gray shadow border */
+  
+}
+.top1 {
+    font-size: 6rem;
+    font-family: sans-serif;
+    margin-top: 150px;
+    margin-left: 80px;
+}
+.top2{
+    font-size: 2rem;
+    margin-top: 30px;
+    margin-left: 80px;
+}
+.top3 {
+    margin-left: 100px;
+    padding: 0px 7px;
+    font-size: 1.4rem;
+    
+    background-color: rgb(26, 24, 24);
+    border: 0 ;
+    color: rgb(238, 233, 233);
+    border-radius: 50px;
+    font-weight: 500;
+}
+.top3:hover{
+    
+    background-color: rgb(238, 233, 233);
+    border: 2px solid rgb(26, 24, 24);
+    color: rgb(26, 24, 24);
+    border-radius: 50px;
+    font-weight: 0;
+} 
+.logos{
+    height: 150px;
+   margin: 10%;
+    display: flex;
+    width: 100%;
+    gap: 63px;
+    align-items: center;
+    overflow: ;
+    width: max-content;
+    animation: anime 15s linear infinite;
+}
+.logos img{
+    object-fit: contain;
+}
+@keyframes anime {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(calc(-100%/2));
+    }
+}
